@@ -4,7 +4,7 @@ A simple file system manager using Python and Tkinter GUI with Create, Read, Upd
 * Directory Navigation
   - Double click folders
   - Back button
-  - displays number of items and currnt file path
+  - displays number of items and current file path
 * Read
   - Name
   - Type (File/Folder)
